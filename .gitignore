@@ -1,0 +1,39 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training runs and generated outputs
+runs/
+runs_local/
+model_comparison_outputs/
+traffic_all_models_deploy_outputs.zip
+
+# Superseded single-model deployment notebook
+Deploy_Traffic_Signs_YOLO11s.ipynb
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Local datasets and credentials
+datasets/
+data/
+kaggle.json
+.env
+
+# Generated local deployment artifacts
+saved_models/
